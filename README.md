@@ -24,7 +24,7 @@ I am a **Systems Engineer** focused on building robust, scalable backend service
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | TypeScript, JavaScript, Bash, PHP |
-| **Backend Frameworks** | NestJS, Express.js, Node.js, Laravel |
+| **Backend Frameworks** | NestJS, Express.js, Node.js, Laravel, Python |
 | **Cloud & Infrastructure** | AWS, Azure, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions |
 | **Data Management** | PostgreSQL, MySQL, MongoDB, Redis |
 | **Observability & Tools** | Jest, Nginx, Linux (Ubuntu/Debian), Grafana, Prometheus |
